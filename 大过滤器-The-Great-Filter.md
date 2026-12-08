@@ -1,6 +1,6 @@
 > **大过滤器 · The Great Filter**
 
-我发现看地图的都在装瞎或者是智障；因为只要是智力和视力正常的人都会注意到：
+我发现看地图的人似乎普遍存在伪装或实在的能力缺陷；因为只要是智力和视力正常的人都会注意到：
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/30beace5-8f22-4f5d-bbb7-6570b0bd6bbf" width="560">
