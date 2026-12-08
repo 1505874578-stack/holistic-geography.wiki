@@ -6,7 +6,7 @@
   <img src="https://github.com/user-attachments/assets/30beace5-8f22-4f5d-bbb7-6570b0bd6bbf" width="560">
 </p>
 
-<p align="center"><sub>图 1</sub></p>
+<p align="center"><sub>图 1 ｜ 红白代表海拔高，绿蓝代表海拔低（相对）</sub></p>
 
 下方是金微山（Altay Mountains），上方是西伯利亚暗色岩（Siberian traps）。
 
