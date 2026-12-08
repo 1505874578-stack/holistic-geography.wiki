@@ -1,4 +1,4 @@
-<h1 align="center">整体地理学</h1>
+<h1 align="center">构造地理学</h1>
 
 <p align="center"><sub>H O L I S T I C &nbsp;&nbsp; G E O G R A P H Y</sub></p>
 
